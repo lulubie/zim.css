@@ -1,0 +1,983 @@
+@font-face {
+  font-family: "INVADER";
+  src: url("data:font/woff2;base64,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") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+{
+}
+
+
+<style>
+/* wrapper keeps both elements centered */
+.hover-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 25px;
+}
+
+/* GIF div (link already inserted) */
+.left-gif {
+  width: 200px;
+  height: 60px;
+  background-image: url("https://media.tenor.com/t66Xv4NeXXkAAAAj/mayo-gir.gif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  flex: 0 0 auto;
+}
+
+/* hover box */
+.hover-box {
+  width: 140px;
+  height: 70px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.hover-box:hover {
+  width: 220px;
+  height: 110px;
+  background: rgba(0, 0, 0, 0.6);
+}
+</style>
+
+<div class="hover-wrapper">
+  <div class="left-gif"></div>
+  <div class="hover-box"></div>
+</div>
+
+
+body,
+h1,
+h2,
+h3,
+.sidebar h3,
+.navbar,
+.breadcrumb,
+.table,
+.panel,
+input,
+textarea,
+select,
+#chatMessageContainer,
+div.container.footer {
+  font-family: "INVADER", sans-serif !important;
+}
+
+h1 { font-family: "INVADER", sans-serif !important; font-size: 90px; }
+.sidebar h3 { font-family: "INVADER", sans-serif !important; font-size: 26px; }
+
+* { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+ .game-font { font-family: "INVADER", sans-serif !important; } *
+
+
+body, h1, h2, h3, p, td, th, a, li, input, textarea, select {
+    color: #F18DF2 !important;
+}
+
+
+body {
+  background: url("https://i.postimg.cc/1tQ3jCn8/35995.jpg") center center fixed;
+  background-size: cover;
+  color: #F18DF2;
+}
+body {
+  cursor: url("https://i.postimg.cc/rmNq1RWW/image-2025-12-10-053120973-removebg-preview-cropped.png"), auto;
+}
+
+.container.main {
+  background: rgba(10, 15, 21, 0.5);
+  border: none;
+  box-shadow: rgba(100, 115, 69, 0.25) 0px 30px 432px -5px inset,
+              rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+  border-radius: 15px;
+}
+
+.col-md-9 {
+  background: none;
+  border-right: none;
+}
+
+/* -------------------------------------- */
+/* TOPBAR                                 */
+/* -------------------------------------- */
+
+.topbar {
+  background: rgba(1,1,1,0.5);
+  border: none;
+  color: #647345;
+  border-radius: 15px;
+}
+
+/* -------------------------------------- */
+/* NAVIGATION BAR                         */
+/* -------------------------------------- */
+
+.navbar {
+  background: rgba(1,1,1,0.5);
+  border-bottom: none;
+  color: #647345;
+  border-radius: 15px;
+}
+
+.navbar li a {
+  color: #A6249D !important;
+}
+
+.navbar li a:hover {
+  background: rgba(1,1,1,0.5) !important;
+  color: #A6249D !important;
+  border-radius: 999px;
+}
+
+/* BREADCRUMB (Home / Den) */
+
+
+.breadcrumb {
+	background: rgba(1, 1, 1, 0.5) !important;
+        border: none;
+	border-radius: 0px
+}
+
+
+/* BREADCRUMB TEXT */
+
+
+.breadcrumb .active {
+	color: #647345
+}
+
+
+/* BOOKMARK BUTTON */
+
+
+input.floatright, input.floatright:hover {
+	background: rgba(1, 1, 1, 0.5) !important;
+        border: none !important;
+	border-radius: 0px;
+	color: #647345 !important;    
+}
+
+
+/* SWITCH ACCOUNT BUTTON */
+
+
+button.button, button.button:hover {
+	background: rgba(1, 1, 1, 0.5);
+        border: none !important;
+	border-radius: 0px;
+        text-shadow: none !important;
+	color: #647345 !important
+}
+
+
+/* ALERTS (ie. "Your lionesses have returned from hunting!") */
+
+
+.alert,
+.alert-warning,
+.alert-danger {
+	background: rgba(215, 13, 243, 0.5) !important;
+	border: none;
+	color: #C8E391;
+	border-radius: 999px !important
+}
+
+
+/* BIGGEST HEADER ("___"'s DEN) */
+
+
+h1 {
+	color: #F18DF2;
+	font-size: 90px;
+	text-align: center;
+        font-family: 'FONT NAME'
+}
+
+
+
+/* MEDIUM HEADER */
+
+
+h2 {
+	color: #9AB369;
+	font-size: 24px;
+	text-align: center
+}
+
+
+
+
+/* SMALL HEADER */
+
+
+h3 {
+	color: #9AB369 !important;
+	font-size: 14px !important
+}
+
+
+/* RIGHT SIDE PANEL HEADER */
+
+
+.sidebar h3 {
+	color: #000000 !important;
+        font-size: 26px !important;
+        font-family: 'FONT NAME'
+}
+
+
+/* RIGHT SIDE PANELS */
+.panel {
+	background: rgba(1, 1, 1, 0.5) !important;
+	box-shadow: none !important;
+	border: none !important;
+	color: #9AB369 !important;
+	border-radius: 20px
+}
+
+
+/* ENERGY BAR BACKGROUND */
+.progress {
+	background: rgba(197, 34, 242);
+	color: #C522F2 !important;
+	border-radius: 200px !important
+}
+
+
+/* ENERGY BAR COLOR */
+.progress-bar {
+	background: rgba(189, 219, 125);
+	color: #BDDB7D !important;
+	border-radius: 999px !important
+}
+
+
+/* ENERGY BAR TEXT */
+.progress div {
+	color: #400606 !important
+}
+
+
+.s-chat-message:nth-child(even) {
+	background: #400606 !important;
+	border: none !important;
+}
+
+.s-chat-message:nth-child(odd) {
+	background: #7f515c !important;
+	border: none !important;
+}
+
+/* PINNED MESSAGE */
+.s-chat-message__pinned {
+	background: #7f515c !important;
+	color: #9f696a !important;
+	border: none !important;
+}
+
+.s-chat-message_timestamp {
+	color: #25192d !important;
+}
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+button#label_currentChannel /* Channel Button ie. Main, Sales */ {
+	background: rgba(197, 34, 242) !important;
+        color: #F18DF2 !important;
+	border: none !important
+}
+
+
+/* LION INFO TABLE (Level, Stats, Territory Count, Etc.) */
+
+
+
+
+/* PANEL BACKGROUND COLOR */
+
+
+.table {
+	background: rgba(1, 1, 1, 0.3);
+	border: none !important;
+	border-collapse: separate;
+	border-radius: 30px
+}
+
+
+
+
+/* HEADERS COLOR (King Name + Title, "There are _ lions with mutations in _'s pride.") */
+
+
+.top,
+.bottom,
+th {
+	background: rgba(1, 1, 1, 0.5) !important;
+	color: #647345 !important;
+	border-radius: 25px
+}
+
+
+td.bottom a {
+        text-decoration: none !important
+}
+
+
+/* Color behind "Level, Stats, Branch, Territory" etc. */
+
+
+.inner-table .left {
+	background: rgba(100, 115, 69, 0.5) !important;
+        color: #2e2a2b;
+	border-radius: 999px
+}
+
+
+
+
+/* Color behind the number of all of the things above */
+
+
+.inner-table .right {
+	background: none;
+	border-radius: 25px !important
+}
+
+
+td.right {
+	border-radius: 50px !important
+}
+
+
+/* IGNORE */
+.right_odd {
+	background: none !important
+}
+
+
+/* Affects the color behind "_ Unsorted", "_ Pregnant Lionesses", "View Pride Overview", and cave/mound names */
+
+
+.cave-grid {
+	background: none;
+border: none;
+}
+
+
+
+
+.mound-grid {
+	background:none;
+border: none;
+}
+
+
+/* FEED ALL, PLAY ALL */
+
+
+.feature {
+	background: rgba(1, 1, 1, 0.5) !important;
+	color: #C522F2!important;
+	border: 1px solid #000000 !important;
+	border-radius: 0px !important
+}
+
+
+/* "King Dynasty, Pride Dynasty, Achievements, Showcase" Panels */
+
+
+.feature,
+div.left {
+	background: rgba(1, 1, 1, 0.5);
+	border: none;
+	border-radius: 25px !important
+}
+
+
+/* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
+
+
+.table .left {
+	background: rgba(1, 1, 1, 0.5);
+        border-radius: 50px
+}
+
+
+/* Color behind the content of the elements listed above */
+
+
+input,
+select,
+textarea {
+	background: rgba(1, 1, 1, 0.5) !important;
+	border: none !important;
+	border-radius: 0px !important;
+	color: #C522F2 !important;
+	box-shadow: none !important;
+	text-shadow: none !important
+}
+
+
+/* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
+
+
+.item-header {
+	background: rgba(1, 1, 1, 0.5) !important;
+	color: #C522F2  !important;
+	border-radius: 0px !important;
+}
+
+
+.item {
+	background: rgba(1, 1, 1, 0.5) !important;
+	border: none !important;
+	border-radius: 0px !important
+}
+ hr {
+display:none;
+}
+div.floatright > small {
+    display:none;
+}
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(1) {
+    font-size:0px;
+}   
+ 
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(1)::after {
+    content:'Message';
+    font-size:18px;
+}
+ 
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(3) {
+    font-size:0px;
+}   
+ 
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(3)::after {
+    content:'Send Gift!';
+    font-size:18px;
+}
+ 
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(5) {
+    font-size:0px;
+}
+ 
+#player > tbody > tr.right > td:nth-child(1) > div.xlarge > a:nth-child(5)::after {
+    content:'Create Trade';
+    font-size:18px;
+}
+ 
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(1) {
+    font-size:0px;
+}
+ 
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(1)::after {
+    content:'View Wishlist';
+    font-size:14px;
+}
+ 
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(3) {
+    font-size:0px;
+}
+ 
+#player > tbody > tr.right > td:nth-child(1) > p > a:nth-child(3)::after {
+    content:'View Trades';
+    font-size:14px;
+} 
+
+/* ACCOUNT OPTIONS ON/OFF TOGGLE SWITCH */
+
+
+div.slider.round /* Background */ {
+	background: #A6249D !important
+}
+
+
+div.slider.round::before /* Circle Part */ {
+	background: #647345!important
+}
+
+
+/* Copyright, Terms of Service, CoC, etc. */
+
+
+div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+        color: #647345 !important;
+        text-shadow: none !important
+}
+
+
+/* LINK COLOR */
+
+
+a:link,
+a:visited {
+	color: #FF2EB9 !important
+}
+
+
+/* LINK HOVER COLOR */
+
+
+a:hover {
+	color: #7A0B55 !important
+}
+
+
+
+
+/* BOX CONTAINER */
+
+
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex
+}
+
+
+
+
+/* HOVER BOXES */
+
+
+.smallhoverbox {
+	float: left;
+	background: rgba(1, 1, 1, 0.5);
+	color: #000000;
+	padding: 10px;
+	border: none;
+	border-radius: 0px;
+	margin: 10px;
+	height: 50px;
+	width: 28.4%;
+	overflow: auto;
+        transition: 3s
+}
+
+
+
+/* SCROLL BAR */
+
+
+/* WIDTH */
+
+
+::-webkit-scrollbar {
+	width: 10px
+}
+
+
+
+
+/* BACKGROUND */
+
+
+::-webkit-scrollbar-track {
+	background: #FF1FB4
+}
+
+
+
+
+/* "THUMB" */
+
+
+::-webkit-scrollbar-thumb {
+	background: #BFDE7E;
+	border-radius: 0px
+}
+
+
+
+
+/* LION AND USER AVATAR OPACITY */
+
+
+div#lion_image {
+	opacity: 0.8
+}
+
+
+table#player img {
+	opacity: 0.8
+}
+
+
+
+
+/* CIRCULAR LION AND USER AVATAR */
+
+
+div#lion_image {
+	border-radius: 55% !important;
+	overflow: hidden;
+	margin-top: 15px; /* May need adjusting */
+	margin-left: 12px /* May need adjusting */
+}
+
+
+table#player img {
+	border-radius: 50% !important;
+	overflow: hidden
+}
+
+
+
+
+/* LIODEN LOGO REPLACER */
+
+
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
+    content: url("https://i.postimg.cc/dVp8R20x/image-2025-12-10-030526167-removebg-preview.png");
+    display: block;
+    margin: 0px; 
+    padding: 0px;
+    float: left;
+
+    /* RESIZE */
+    width: 110px;
+    height: 180px;
+}
+
+
+
+/* CAVE / MOUND IMAGES */
+
+
+div.cave-grid>img /* Pregnant Lionesses */ {
+	content: url('https://i.postimg.cc/ydRcpwwJ/image-2025-12-10-023718252.png'); !important
+background-repeat: no-repeat;
+    background-position: center;
+background-size: contain;
+width: 150px;
+height: 160px;
+	border: none !important;
+	border-radius: 0px !important
+}
+
+
+a[href$="CAVE ID"]>div.cave-grid>img {
+	content: url('https://www.clipartmax.com/png/full/127-1272783_invader-zim-comics-dib.png'); !important
+background-repeat: no-repeat;
+    background-position: center;
+background-size: contain;
+width: 200px;
+height: 100px;
+	border: none !important;
+	border-radius: 0px !important
+}
+
+
+
+a[href$="lionoverview.php?id=PLAYER ID"]>div.cave-grid>img /* Pride Overview */ {
+	content: url('https://www.clipartmax.com/png/full/127-1272783_invader-zim-comics-dib.png'); !important
+; !important
+background-repeat: no-repeat;
+    background-position: center;
+background-size: contain;
+width: 200px;
+height: 100px;
+	border: none !important;
+	border-radius: 0px !important
+}
+
+
+a[href$="unsorted.php?id=PLAYER ID"]>div.cave-grid>img /* Unsorted */ {
+	content: url('https://www.clipartmax.com/png/full/127-1272783_invader-zim-comics-dib.png') !important
+}
+
+
+.mound-grid img /* Mound(s) */ {
+	background: url("https://i.postimg.cc/P5bJCdYR/image-2025-12-10-022857996.png");background-repeat: no-repeat;
+    background-position: center;
+background-size: contain;
+width: 200px;
+height: 100px;
+	border: none !important;
+	border-radius: 0px !important
+	width: 10;
+	height: 10px;
+	padding-top: 80px;
+	padding-right: 130px;
+background-align: center;
+}
+
+
+/* MAKES BOXES/DESCRIPTION SHOW ON MOBILE */
+
+
+@media only screen and (max-width: 767px) {
+        .container.main .hidden-xs {
+            display: block !important;
+        }
+}
+
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+	display: block !important;
+}
+
+
+@media only screen and (min-width: 1200px) {
+		div.quote {
+			width: 790px;
+		}
+	}
+/* GB/SB ICONS */
+ 
+/* GOLD BEETLE */
+img[src$="gold.png"] {
+    content:url('https://i.postimg.cc/LX2Fx06s/image-2025-12-10-042653780.png')!important;
+    width:20px!important;
+    height: 25px;
+ 
+}
+ 
+/* SILVER BEETLE */
+img[src$="silver.png"] {
+    content:url('https://i.postimg.cc/bvLmj69N/image-2025-12-10-042920235.png')!important;
+    width:20px!important;
+    height: 25px;
+ 
+}
+ 
+/* EVENT CURRENCY */
+ 
+/* JAN */
+img[src$="dermestid.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* FEB */
+img[src$="heartshell.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* MARCH */
+img[src$="beetlerhino.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* APRIL */
+img[src$="easteregg.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+ 
+/* MAY */
+img[src$="beetlemant.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* JUNE */
+img[src$="khepri.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* JULY MS */
+img[src$="shard.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* JULY AC */
+img[src$="axion.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+}
+ 
+/* AUG CB */
+img[src$="beetlecarrion.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* AUG DB */
+img[src$="bone.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* SEPT JB */
+img[src$="beetlejewel.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* SEPT ET */
+img[src$="eldritch.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* OCT BB */
+img[src$="beetleblood.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* OCT NF */
+img[src$="nephelinefeather.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+}
+ 
+/* OCT DS */
+img[src$="demonicscale.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+ 
+/* NOV */
+img[src$="scarabbeetle.png"] {
+   content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+}
+ 
+/* DEC */
+img[src$="stinkbug.png"] {
+    content:url('https://i.postimg.cc/XvFyfXpS/gir-gir-invader-zim.gif')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+
+ 
+#about > tbody > tr:nth-child(1) > td > div::before {
+    content:'INVADER';
+    font-size:17px;
+    
+}
+img[src$="gift.png"] {
+    content:url('https://i.postimg.cc/3xNXvKgX/image-2025-12-10-043146725.png')!important;
+    width:25px!important;
+    height:35px;
+ 
+}
+img[src$="ancestors.jpg"] {
+    content:url('https://i.pinimg.com/736x/63/e3/a3/63e3a315a41870090a086b77199c0b6b.jpg')!important;
+    width:250px!important;
+    height:50px;
+ 
+}
+ 
+/* PRIDE DYNASTY */
+img[src$="ancestorsfem.png"] {
+    content:url('https://i.pinimg.com/736x/3d/c6/64/3dc66493ce1b38ff5ec4ba84f320c94a.jpg')!important;
+    width:250px!important;
+    height:50px;
+ 
+}
+ 
+/* ACHIEVMENTS */
+img[src$="achievements.jpg"] {
+    content:url('https://i.pinimg.com/736x/87/90/89/879089ac1c7d863f93c9d7a0f5aa8a2c.jpg')!important;
+    width:250px!important;
+    height: 50px;
+ 
+}
+ 
+/* SHOWCASE */
+img[src$="showcase/banner.png"] {
+    content:url('https://cdn.pfps.gg/banners/7010-invader-zim.png')!important;
+    width:px!250important;
+    height: 50px;
+ 
+}
+.member-online {
+    background: rgba(207,207,207,0);
+    content:url('https://i.redd.it/8mngdccdfkgd1.gif')!important;
+     width:45px!important;
+     height:50px;
+    margin:0px;
+ 
+}
+.member-offline {
+    background: rgba(207,207,207,0);
+    content:url('https://i.postimg.cc/pVqbWZkw/2363628-04496.gif')!important;
+     width:45px!important;
+     height:50px;
+ 
+}
+/* TIME DAY */
+img[src$="day.png"] {
+    content:url('https://i.postimg.cc/XJnjhv7b/2599340-9111c-ezgif-com-resize.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* TIME NIGHT */
+img[src$="night.png"] {
+    content:url('https://i.postimg.cc/XJnjhv7b/2599340-9111c-ezgif-com-resize.gif')!important;
+    height:30px;
+    margin:2px;
+    width:20px!important;
+    
+ 
+}
+ 
+/* SEASON */
+ 
+/* DRY SEASON */
+img[src$="dry.png"] {
+    content:url('https://i.postimg.cc/bNynbzQC/2361569-3363d-ezgif-com-resize.gif')!important;
+    width:20px!important;
+ 
+}
+ 
+/* WET SEASON */
+img[src$="wet.png"] {
+    content:url('https://i.postimg.cc/bNynbzQC/2361569-3363d-ezgif-com-resize.gif')!important;
+    
+    width:20px!important;
+ 
+}
+
